@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="pl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Roman – muzyka na wesele</title>
+    <meta name="description" content="Roman – muzyka na żywo na wesela i przyjęcia. Nagrania, repertuar, oferta i kontakt.">
+    <!-- Blokuje Google, dopóki strona jest w budowie. USUŃ przed publikacją. -->
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#0f3b33">
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="./vendor/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<!-- Wszystko w [nawiasach kwadratowych] jest do uzupełnienia -->
+
+<body data-bs-spy="scroll" data-bs-target="#nawigacja" data-bs-root-margin="0px 0px -60%">
+    <a class="visually-hidden-focusable skip-link" href="#tresc">Przejdź do treści</a>
+
+    <!-- NAWIGACJA -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="nawigacja" data-bs-theme="dark" aria-label="Menu główne">
+        <div class="container">
+            <a class="navbar-brand" href="#start">Roman</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Pokaż menu">
+                <i class="bi bi-list" aria-hidden="true"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="#o-mnie">O mnie</a>
+                    <a class="nav-link" href="#nagrania">Nagrania</a>
+                    <a class="nav-link" href="#oferta">Oferta</a>
+                    <a class="nav-link" href="#repertuar">Repertuar</a>
+                    <a class="nav-link" href="#galeria">Galeria</a>
+                    <a class="nav-link" href="#pytania">Pytania</a>
+                    <a class="nav-link" href="#kontakt">Kontakt</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- START -->
+    <header class="hero" id="start">
+        <svg class="lights" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+            <path class="wire" d="M-20 60 Q300 230 620 40 Q920 200 1220 40" />
+            <g class="bulbs">
+                <circle cx="76" cy="112" r="9" />
+                <circle cx="204" cy="144" r="9" />
+                <circle cx="332" cy="147" r="9" />
+                <circle cx="460" cy="122" r="9" />
+                <circle cx="740" cy="100" r="9" />
+                <circle cx="860" cy="126" r="9" />
+                <circle cx="980" cy="126" r="9" />
+                <circle cx="1100" cy="100" r="9" />
+            </g>
+        </svg>
+        <div class="container hero-content">
+            <h1>Gram, żeby nikt nie chciał schodzić z&nbsp;parkietu</h1>
+            <p class="lead">Nazywam się Roman i gram na weselach. Muzyka na żywo, od pierwszego tańca do ostatniej piosenki.</p>
+            <div class="d-flex flex-wrap gap-3">
+                <a class="btn btn-main" href="#kontakt">Zapytaj o termin</a>
+                <a class="btn btn-ghost" href="#nagrania">Posłuchaj, jak gram</a>
+            </div>
+        </div>
+        <div class="keys" aria-hidden="true"></div>
+    </header>
+
+    <main id="tresc">
+
+        <!-- O MNIE -->
+        <section id="o-mnie">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-5">
+                        <!-- Podmień na zdjęcie Romana, najlepiej pionowe 4:5 -->
+                        <img class="portrait" src="./img/portret.svg" width="800" height="1000" alt="Miejsce na zdjęcie portretowe">
+                    </div>
+                    <div class="col-lg-7">
+                        <h2>O mnie</h2>
+                        <p class="fs-5">[Kilka zdań o Romanie: skąd jest, na czym gra, jak zaczęła się jego przygoda z muzyką i za co lubi wesela.]</p>
+                        <dl class="facts">
+                            <div><dt>Instrumenty</dt><dd>[np. akordeon, klawisze, śpiew]</dd></div>
+                            <div><dt>Gram od</dt><dd>[rok]</dd></div>
+                            <div><dt>Dojeżdżam</dt><dd>[miasto i okolice]</dd></div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NAGRANIA -->
+        <section id="nagrania" class="dark">
+            <div class="container">
+                <h2>Posłuchaj</h2>
+                <p class="intro">Najlepiej przekonać się na własne uszy.</p>
+                <!-- Wrzuć plik do folderu audio i wpisz jego nazwę w data-src, np. data-src="./audio/walc.mp3" -->
+                <ul class="tracks list-unstyled">
+                    <li data-src=""><strong>[Tytuł nagrania 1]</strong><span>[np. pierwszy taniec]</span></li>
+                    <li data-src=""><strong>[Tytuł nagrania 2]</strong><span>[np. biesiada]</span></li>
+                    <li data-src=""><strong>[Tytuł nagrania 3]</strong><span>[np. disco]</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- OFERTA -->
+        <section id="oferta">
+            <div class="container">
+                <h2>Oferta</h2>
+                <p class="intro">Trzy okazje, na które najczęściej potrzebna jest muzyka. Zakres zawsze ustalamy razem.</p>
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <article class="offer">
+                            <h3>Ceremonia</h3>
+                            <p>Oprawa muzyczna ślubu w kościele, urzędzie lub plenerze.</p>
+                            <ul>
+                                <li>[co wchodzi w zakres]</li>
+                                <li>[czas trwania]</li>
+                            </ul>
+                            <p class="price">[cena] zł</p>
+                            <a class="btn btn-line" href="#kontakt" data-offer="Ceremonia">Zapytaj o ceremonię</a>
+                        </article>
+                    </div>
+                    <div class="col-lg-4">
+                        <article class="offer offer-main">
+                            <h3>Wesele</h3>
+                            <p>Muzyka na całe przyjęcie: pierwszy taniec, zabawa i oczepiny.</p>
+                            <ul>
+                                <li>[co wchodzi w zakres]</li>
+                                <li>[godziny grania]</li>
+                                <li>[nagłośnienie i światła]</li>
+                            </ul>
+                            <p class="price">[cena] zł</p>
+                            <a class="btn btn-main" href="#kontakt" data-offer="Wesele">Zapytaj o wesele</a>
+                        </article>
+                    </div>
+                    <div class="col-lg-4">
+                        <article class="offer">
+                            <h3>Inne przyjęcia</h3>
+                            <p>Poprawiny, urodziny, jubileusze i imprezy firmowe.</p>
+                            <ul>
+                                <li>[co wchodzi w zakres]</li>
+                                <li>[czas trwania]</li>
+                            </ul>
+                            <p class="price">[cena] zł</p>
+                            <a class="btn btn-line" href="#kontakt" data-offer="Inne przyjęcie">Zapytaj o przyjęcie</a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REPERTUAR -->
+        <section id="repertuar" class="tint">
+            <div class="container">
+                <h2>Repertuar</h2>
+                <p class="intro">Masz ulubioną piosenkę, której tu nie ma? Napisz, sprawdzimy, co da się zrobić.</p>
+                <div class="repertoire">
+                    <div><h3>Pierwszy taniec</h3><ul><li>[Tytuł – wykonawca]</li><li>[Tytuł – wykonawca]</li></ul></div>
+                    <div><h3>Biesiada</h3><ul><li>[Tytuł – wykonawca]</li><li>[Tytuł – wykonawca]</li></ul></div>
+                    <div><h3>Polskie przeboje</h3><ul><li>[Tytuł – wykonawca]</li><li>[Tytuł – wykonawca]</li></ul></div>
+                    <div><h3>Zagraniczne hity</h3><ul><li>[Tytuł – wykonawca]</li><li>[Tytuł – wykonawca]</li></ul></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERIA: data-cat to kategoria filtra (wesele / ceremonia / inne) -->
+        <section id="galeria">
+            <div class="container">
+                <h2>Galeria</h2>
+                <div class="filters" role="group" aria-label="Filtruj zdjęcia">
+                    <button type="button" data-filter="all" aria-pressed="true">Wszystkie</button>
+                    <button type="button" data-filter="wesele" aria-pressed="false">Wesela</button>
+                    <button type="button" data-filter="ceremonia" aria-pressed="false">Ceremonie</button>
+                    <button type="button" data-filter="inne" aria-pressed="false">Inne</button>
+                </div>
+                <div class="gallery">
+                    <button type="button" data-cat="wesele"><img src="./img/zdjecie-1.svg" width="900" height="675" loading="lazy" alt="Miejsce na zdjęcie z wesela 1"></button>
+                    <button type="button" data-cat="ceremonia"><img src="./img/zdjecie-2.svg" width="900" height="675" loading="lazy" alt="Miejsce na zdjęcie z ceremonii 1"></button>
+                    <button type="button" data-cat="wesele"><img src="./img/zdjecie-3.svg" width="900" height="675" loading="lazy" alt="Miejsce na zdjęcie z wesela 2"></button>
+                    <button type="button" data-cat="inne"><img src="./img/zdjecie-1.svg" width="900" height="675" loading="lazy" alt="Miejsce na zdjęcie z przyjęcia 1"></button>
+                    <button type="button" data-cat="wesele"><img src="./img/zdjecie-2.svg" width="900" height="675" loading="lazy" alt="Miejsce na zdjęcie z wesela 3"></button>
+                    <button type="button" data-cat="ceremonia"><img src="./img/zdjecie-3.svg" width="900" height="675" loading="lazy" alt="Miejsce na zdjęcie z ceremonii 2"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- OPINIE: wpisuj tylko prawdziwe, za zgodą autorów -->
+        <section id="opinie" class="dark">
+            <div class="container">
+                <h2>Co mówią pary młode</h2>
+                <div class="row g-5 mt-0">
+                    <figure class="col-md-6"><blockquote>[Prawdziwa opinia pary młodej]</blockquote><figcaption>[Imiona, data wesela]</figcaption></figure>
+                    <figure class="col-md-6"><blockquote>[Prawdziwa opinia pary młodej]</blockquote><figcaption>[Imiona, data wesela]</figcaption></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- PYTANIA -->
+        <section id="pytania">
+            <div class="container narrow">
+                <h2>Częste pytania</h2>
+                <details><summary>Z jakim wyprzedzeniem rezerwować termin?</summary><p>[Odpowiedź]</p></details>
+                <details><summary>Czy masz własne nagłośnienie i światła?</summary><p>[Odpowiedź]</p></details>
+                <details><summary>Czy prowadzisz oczepiny i zabawy?</summary><p>[Odpowiedź]</p></details>
+                <details><summary>Czy podpisujemy umowę i ile wynosi zadatek?</summary><p>[Odpowiedź]</p></details>
+            </div>
+        </section>
+
+        <!-- KONTAKT -->
+        <section id="kontakt" class="tint">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <h2>Zapytaj o termin</h2>
+                        <p class="fs-5">Podaj datę i miejsce, a odpiszę, czy jestem wolny.</p>
+                        <!-- Po uzupełnieniu zamień na linki: <a href="tel:+48..."> oraz <a href="mailto:..."> -->
+                        <ul class="contact-list list-unstyled">
+                            <li><i class="bi bi-telephone" aria-hidden="true"></i> [numer telefonu]</li>
+                            <li><i class="bi bi-envelope" aria-hidden="true"></i> [adres e-mail]</li>
+                            <li><i class="bi bi-geo-alt" aria-hidden="true"></i> [miasto i okolice]</li>
+                            <li><i class="bi bi-facebook" aria-hidden="true"></i> [link do Facebooka]</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-7">
+                        <!-- Wpisz e-mail Romana w data-email. Formularz otworzy gotową wiadomość w programie pocztowym. -->
+                        <form id="formularz" data-email="">
+                            <div class="row g-3">
+                                <div class="col-sm-6"><label class="form-label" for="imie">Imię i nazwisko</label><input class="form-control" id="imie" name="imie" autocomplete="name" required></div>
+                                <div class="col-sm-6"><label class="form-label" for="telefon">Telefon</label><input class="form-control" id="telefon" name="telefon" type="tel" autocomplete="tel" required></div>
+                                <div class="col-sm-6"><label class="form-label" for="data">Data imprezy</label><input class="form-control" id="data" name="data" type="date" required></div>
+                                <div class="col-sm-6"><label class="form-label" for="miejsce">Miejscowość lub sala</label><input class="form-control" id="miejsce" name="miejsce"></div>
+                                <div class="col-12"><label class="form-label" for="okazja">Okazja</label>
+                                    <select class="form-select" id="okazja" name="okazja">
+                                        <option>Wesele</option>
+                                        <option>Ceremonia</option>
+                                        <option>Inne przyjęcie</option>
+                                    </select>
+                                </div>
+                                <div class="col-12"><label class="form-label" for="wiadomosc">Wiadomość (opcjonalnie)</label><textarea class="form-control" id="wiadomosc" name="wiadomosc" rows="4"></textarea></div>
+                            </div>
+                            <button class="btn btn-main mt-4" type="submit">Przygotuj wiadomość</button>
+                            <p id="status" class="mt-3 mb-0" role="status"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">&copy; <span id="rok">2026</span> Roman – muzyka na wesele</div>
+    </footer>
+
+    <!-- Powiększone zdjęcie z galerii -->
+    <dialog id="podglad" aria-label="Powiększone zdjęcie">
+        <button type="button" aria-label="Zamknij"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        <img src="./img/zdjecie-1.svg" alt="">
+    </dialog>
+
+    <script src="./vendor/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
